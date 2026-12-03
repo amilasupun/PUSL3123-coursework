@@ -1,0 +1,5 @@
+Model,Train acc (%),Val acc (%),Test acc (%),Train-Test gap (pp),Test loss,Best epoch,Test acc vs baseline (pp)
+Baseline CNN,85.16,72.42,71.68,13.48,0.9,11,0.0
+Dropout (p=0.5),83.86,76.08,75.59,8.27,0.73,20,3.91
+Data augmentation,79.13,75.72,74.45,4.68,0.75,20,2.77
+Dropout + augmentation,75.81,74.98,73.22,2.59,0.78,17,1.54

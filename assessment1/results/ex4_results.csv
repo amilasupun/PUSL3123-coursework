@@ -1,0 +1,7 @@
+Variant,Experiment,Setting,Parameters,Val acc (%),Final train loss,Train acc (%),Train-Val gap (pp),Best epoch,Train time (s),Test acc (%) [reporting only]
+Width 16-32,width,16-32,25578,70.18,0.633,77.787,7.607,15,214.953,68.55
+Width 32-64,width,32-64,60362,72.56,0.298,86.024,13.464,11,221.867,71.64
+Width 64-128,width,64-128,157578,73.36,0.133,83.622,10.262,6,225.132,71.61
+Depth 3 conv,depth,3,97290,75.06,0.14,91.453,16.393,12,224.717,73.52
+Depth 4 conv,depth,4,106538,76.64,0.115,92.407,15.767,10,228.045,75.5
+Depth 5 conv,depth,5,143466,76.54,0.141,93.411,16.871,14,228.279,75.51
