@@ -1,0 +1,10 @@
+# PUSL3123 Assessment 1 - minimal dependencies (CIFAR-10: MLP, CNN, regularisation, width/depth)
+# Reported results were produced on Google Colab (T4 GPU) with PyTorch 2.14.1 (CUDA 13.0).
+# Local development environment (macOS, CPU): torch 2.2.2, torchvision 0.17.2, numpy 1.26.4.
+# Any recent PyTorch release (>= 2.2) works.
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.9
+jupyter>=1.1
